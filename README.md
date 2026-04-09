@@ -12,6 +12,6 @@ A digital system designed to manage book inventory, borrowing records, penalties
 * **Penalty Tracking:** Automatically calculates overdue days and manages record status.
 
 ## Tech Stack
-* **Language:** PHP / Laravel
+* **Language:** PHP / Laravel, JavaScript
 * **Database:** MySQL
 * **Architecture:** MVC (Model-View-Controller)
